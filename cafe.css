@@ -1,0 +1,73 @@
+h1, p, h2 {
+    text-align: center;
+}
+
+body{
+   background-image:url(./foodie/beans.jpg);
+   font-family:serif;
+}
+.menu{
+    width: 80%;
+    background-color:burlywood;
+    margin: auto;
+    padding: 20px;
+    max-width: 500px;
+}
+
+.flavour, .dessert{
+    text-align: left;
+    width: 49%;
+}
+
+.price{
+    text-align: right;
+    width: 49%;
+}
+
+.item p{
+    display: inline-block;
+}
+
+h1, h2{
+    font-family: monospace;
+}
+
+.established{
+    font-style: italic;
+}
+
+h1{
+    font-size: 40px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+h2{
+    font-size: 30px;
+}
+
+footer{
+    font-size: 15px;
+}
+
+a{
+    color: black;
+}
+
+a:visited{
+    color: #7c4a7c;
+}
+
+a:hover{
+    color: indianred;
+}
+
+a:active{
+    color: #50c878;
+}
+
+img{
+    display: block;
+    margin: auto;
+    margin-top: -25px;
+}
